@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto Multimedia Tech</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="banner-container">
+      <img src="https://images.unsplash.com/photo-1542751110-97427bbecf20" class="banner" alt="Banner">
+      <div class="banner-overlay"></div>
+    </div>
+    
+    <div class="header-content">
+      <h1><i class="fa-solid fa-microchip text-accent"></i> Proyecto Multimedia Tech</h1>
+      
+      <nav class="glass-nav">
+        <button class="btn activa-btn" onclick="mostrarSeccion('inicio', this)"><i class="fa-solid fa-house"></i> Inicio</button>
+        <button class="btn" onclick="mostrarSeccion('galeria', this)"><i class="fa-solid fa-images"></i> Galería</button>
+        <button class="btn" onclick="mostrarSeccion('videoDemo', this)"><i class="fa-solid fa-video"></i> Video</button>
+        <button class="btn" onclick="mostrarSeccion('contacto', this)"><i class="fa-solid fa-envelope"></i> Contacto</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- INICIO -->
+    <section id="inicio" class="seccion activa fade-in">
+      <div class="card glass-card">
+        <h2>Bienvenido a la Experiencia Digital</h2>
+        <p>
+          Este proyecto multimedia integra imágenes, contenido digital, navegación interactiva
+          y una experiencia visual moderna pensada para el usuario. Disfruta de la fusión entre diseño y tecnología.
+        </p>
+        <div class="img-wrapper">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" class="imagen" alt="Tech setup">
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria" class="seccion">
+      <div class="card glass-card">
+        <h2>Galería Tecnológica</h2>
+        <p>Explora nuestras imágenes de alta resolución en esta cuadrícula interactiva.</p>
+        <div class="galeria">
+          <div class="galeria-item"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="Hardware"></div>
+          <div class="galeria-item"><img src="https://images.unsplash.com/photo-1556761175-4b46a572b786" alt="Code"></div>
+          <div class="galeria-item"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Setup"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section id="videoDemo" class="seccion">
+      <div class="card glass-card">
+        <h2>Video de Demostración</h2>
+        <p>Este video interactivo forma parte del contenido multimedia del sitio web:</p>
+        <div class="video-wrapper">
+          <video controls>
+            <source src="Video.mp4" type="video/mp4">
+            Tu navegador no soporta el formato de video.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="seccion">
+      <div class="card glass-card">
+        <h2>Contacto</h2>
+        <p>Completa el formulario a continuación para comunicarte con nosotros. Te responderemos a la brevedad.</p>
+        
+        <form class="formulario">
+          <div class="input-group">
+            <i class="fa-solid fa-user icon-input"></i>
+            <input type="text" placeholder="Nombre completo" required>
+          </div>
+
+          <div class="input-group">
+            <i class="fa-solid fa-envelope icon-input"></i>
+            <input type="email" placeholder="Correo electrónico" required>
+          </div>
+
+          <div class="input-group">
+            <i class="fa-solid fa-tag icon-input"></i>
+            <input type="text" placeholder="Asunto del mensaje" required>
+          </div>
+
+          <div class="input-group align-top">
+            <i class="fa-solid fa-comment icon-input"></i>
+            <textarea placeholder="Escribe tu mensaje aquí..." rows="5" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-form">
+            <span>Enviar Mensaje</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Proyecto Multimedia Tech - Todos los derechos reservados</p>
+    <div class="socials">
+      <i class="fa-brands fa-github"></i>
+      <i class="fa-brands fa-twitter"></i>
+      <i class="fa-brands fa-discord"></i>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
