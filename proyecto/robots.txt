@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://proyectomtech.netlify.app/sitemap.xml
