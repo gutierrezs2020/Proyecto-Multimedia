@@ -1,4 +1,7 @@
-+function mostrarSeccion(id, btnElement) {
+function mostrarSeccion(id, btnElement) {
+  const seccionActiva = document.getElementById(id);
+  if (!seccionActiva) return;
+
   // Ocultar todas las secciones y quitar animación
   const secciones = document.querySelectorAll(".seccion");
   secciones.forEach(sec => {
@@ -7,7 +10,6 @@
   });
 
   // Mostrar la nueva sección
-  const seccionActiva = document.getElementById(id);
   seccionActiva.classList.add("activa");
   
   // Forzar reflow para reiniciar la animación
@@ -15,9 +17,14 @@
   seccionActiva.classList.add("fade-in");
 
   // Actualizar el estado visual del botón seleccionado
-  if (btnElement) {
-    const botones = document.querySelectorAll(".glass-nav .btn");
+  const botones = document.querySelectorAll(".glass-nav .btn");
+  const botonObjetivo = btnElement || Array.from(botones).find(btn => {
+    const handler = btn.getAttribute("onclick") || "";
+    return handler.includes(`'${id}'`) || handler.includes(`"${id}"`);
+  });
+
+  if (botonObjetivo) {
     botones.forEach(btn => btn.classList.remove("activa-btn"));
-    btnElement.classList.add("activa-btn");
+    botonObjetivo.classList.add("activa-btn");
   }
 }
